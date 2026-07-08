@@ -45,4 +45,4 @@ def message():
     return {
         "message":"fastapi testing 8"
     }
-# just adding one line for git practice
+# just deleting that line
