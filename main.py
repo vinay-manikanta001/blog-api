@@ -46,3 +46,5 @@ def message():
         "message":"fastapi testing 8"
     }
 # just deleting that line
+# this is a new line adding for branch testing and how it works on real projects
+
