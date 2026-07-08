@@ -43,6 +43,8 @@ app.include_router(admin_router)
 @app.get("/")
 def message():
     return {
-        "message":"fastapi testing 8"
+        "message":"Profile API by vinay"
     }
 # just deleting that line
+# this is a new line adding for branch testing and how it works on real projects
+
