@@ -1,9 +1,9 @@
 from fastapi import APIRouter,Depends,HTTPException
-from dependencies import get_current_admin
+from core.dependencies import get_current_admin
 from sqlalchemy.orm import Session
-from database import get_db
+from core.database import get_db
 from models import User,Post
-from schemas import UserProfileSchema, UserResponseSchema
+from schemas import UserResponseSchema
 
 admin_router = APIRouter(
     prefix="/admin",

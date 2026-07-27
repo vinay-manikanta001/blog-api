@@ -1,11 +1,8 @@
 from logging.config import fileConfig
-
 from sqlalchemy import engine_from_config
 from sqlalchemy import pool
-
 from alembic import context
-
-from database import Base
+from core.database import Base
 import models
 from dotenv import load_dotenv
 import os

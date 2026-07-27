@@ -1,6 +1,6 @@
 from sqlalchemy.orm import relationship
-from database import Base
-from sqlalchemy import Integer, String, Column, DateTime, Text, ForeignKey
+from core.database import Base
+from sqlalchemy import Integer, String, Column, DateTime, Text, ForeignKey,Boolean
 from datetime import datetime
 
 class User(Base):
@@ -11,6 +11,7 @@ class User(Base):
     email = Column(String,unique=True,nullable=False)
     hashed_password  = Column(String,nullable=False)
     role = Column(String,default="user")
+    is_verified = Column(Boolean,default=False)
     created_at = Column(DateTime,default=datetime.now)
 
     posts = relationship("Post",back_populates="author",cascade="all,delete-orphan")

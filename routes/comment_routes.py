@@ -1,7 +1,7 @@
 
 from fastapi import APIRouter,Depends,HTTPException
-from database import get_db
-from dependencies import get_current_user
+from core.database import get_db
+from core.dependencies import get_current_user
 from sqlalchemy.orm import Session
 from schemas import CreateCommentSchema, CommentResponseSchema
 from models import Comment,Post
