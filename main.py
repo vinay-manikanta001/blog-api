@@ -43,8 +43,7 @@ app.include_router(admin_router)
 @app.get("/")
 def message():
     return {
-        "message":"now here a new testing again new"
+        "message":"Welcome to Blog API"
     }
-# just deleting that line
-# this is a new line adding for branch testing and how it works on real projects
+
 

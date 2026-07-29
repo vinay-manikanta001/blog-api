@@ -11,7 +11,10 @@ class User(Base):
     email = Column(String,unique=True,nullable=False)
     hashed_password  = Column(String,nullable=False)
     role = Column(String,default="user")
+    verification_token = Column(String,nullable = True)
     is_verified = Column(Boolean,default=False)
+    reset_token = Column(String,nullable = True)
+    reset_token_expiry = Column(DateTime, nullable=True)
     created_at = Column(DateTime,default=datetime.now)
 
     posts = relationship("Post",back_populates="author",cascade="all,delete-orphan")

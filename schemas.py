@@ -1,5 +1,5 @@
 from typing import Optional
-from pydantic import BaseModel
+from pydantic import BaseModel,EmailStr
 from datetime import datetime
 
 class UserRegisterSchema(BaseModel):
@@ -85,6 +85,14 @@ class UserProfileSchema(BaseModel):
 
 class MessageResponseSchema(BaseModel):
     message :str
+
+class PasswordForgotSchema(BaseModel):
+    email : EmailStr
+
+class PasswordResetSchema(BaseModel):
+    token:str
+    new_password:str
+    confirm_password:str
 
 
 

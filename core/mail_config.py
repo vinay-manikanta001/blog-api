@@ -26,9 +26,4 @@ conf = ConnectionConfig(
 
 fm = FastMail(conf)
 
-print("USERNAME:", MAIL_USERNAME)
-print("FROM:", MAIL_FROM)
-print("PASSWORD LENGTH:", len(MAIL_PASSWORD))
-print("PASSWORD STARTS WITH:", MAIL_PASSWORD[:2])
-
 
